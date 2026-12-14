@@ -1,0 +1,40 @@
+*{
+    margin: 0%;
+    padding: 0%
+}
+html,body{
+    width:100%;
+    height: 100%;
+}
+body{
+    background-color: antiquewhite;
+}
+div{
+    background-color: aquamarine;
+    width: 350px;
+    height: 200px;
+    border-style: dashed;
+    border-width: 3px;
+    border-color: black;
+    align-items: center;
+    border-radius: 5%;
+}
+rishab{
+    background-color: rgb(1, 38, 92);
+    color: aliceblue;
+    width: 50%;
+    height: 50%;
+}
+#box1{
+    background-color: rgb(234, 234, 12);
+    color: blue; 
+    width: 10%;
+}
+#box2{
+    background-color: rgb(14, 136, 242);
+    color: aquamarine;
+}
+main{
+     display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry Form</title>
+</head>
+<body>
+    <form id="enquiryForm" style="background-color: beige; border: 1px; text-align: center;">
+<fieldset>
+    <legend>Enquiry Form</legend>
+
+        Name:<input type="text" id="name" placeholder="enter your name"><br>
+
+        Address:<textarea id="address"></textarea><br>
+
+        Mobile:<input type="text" id="mobile" maxlength="10"><br>
+
+        email id:<input type="text" id="email" value="abc@gmail.com"><br>
+
+        No. Of People:
+        <select id="people">
+            <option value="">Select</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>5+</option>
+        </select><br>
+
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+
+</fieldset>
+</form>
+
+<hr>
+
+<H1 style="font-family: cursive; text-align: center; color: coral;">
+    Thanks for visiting
+</H1>
+
+<script>
+    document.getElementById("enquiryForm").onsubmit = function(event) {
+
+        event.preventDefault();
+
+        var name = document.getElementById("name").value;
+        var address = document.getElementById("address").value;
+        var mobile = document.getElementById("mobile").value;
+        var email = document.getElementById("email").value;
+        var people = document.getElementById("people").value;
+
+        if (name == "" || address == "" || mobile == "" || email == "" || people == "") {
+            alert("Please fill all the fields.");
+        }
+
+        else if (mobile.length != 10 || isNaN(mobile)) {
+            alert("Please enter a valid 10-digit mobile number.");
+        }
+
+        else if (email.indexOf("@") == -1 || email.indexOf(".") == -1) {
+            alert("Please enter a valid email address.");
+        }
+
+        else {
+            alert("Thank you, " + name + "! Your enquiry has been submitted.");
+            document.getElementById("enquiryForm").reset();
+        }
+    };
+</script>
+
+</body>
+</html>

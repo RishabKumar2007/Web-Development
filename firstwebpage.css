@@ -1,0 +1,7 @@
+div{
+    border: 1px;
+    border-color: azure;
+    border-style: dashed;
+    border-radius: 50%;
+    overflow: hidden;
+}
